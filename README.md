@@ -1,26 +1,26 @@
-# EXORNET — Consumer Trust & Quality Shield for Zimbabwe
+<p align="center">
+  <img src="banner.png" alt="EXORNET Concept Banner" width="100%">
+</p>
 
-**Exornet** is a clean, conversational web & mobile web application that helps everyday Zimbabweans check suspicious EcoCash/Econet messages and verify everyday drinks, cosmetics, and medicines in seconds.
+# EXORNET: Consumer Trust & Product Authenticity Shield for Zimbabwe
 
-> **Built Today:** Clean Web & Mobile Web App featuring a guided chat interface, image/screenshot attachment, on-edge PIN scrubbing, a 5-color Risk/Likelihood Index, and instant support for **all 16 official languages of Zimbabwe** (including Sign Language Visual Mode).  
-> **Future Roadmap:** `+263` WhatsApp Bot and zero-data `*151*9#` USSD for rural feature phones.
+## What is EXORNET?
+Exornet is a fast, conversational web and mobile-web application that helps everyday consumers instantly verify suspicious mobile-money messages and check the authenticity of everyday drinks, cosmetics, and medicines.
 
-## Team
-- **Mphathisi Ndlovu** — Team Leader
-- **Vongai Mukwakwambi**
-- **Siyabonga Khumalo**
-- **Denise Ncube**
+## Why it Exists
+Counterfeit everyday goods and increasingly convincing EcoCash/SMS phishing scams quietly drain household incomes every single day—often targeting people who have no fast, plain-language way to double-check before paying or consuming.
 
-## Quick Start
+Exornet exists to act as a pocket-sized consumer trust shield, turning complex fraud signals and batch checks into clear, instant red-amber-green verdicts anyone can trust in seconds.
 
-```bash
-chmod +x run.sh
-./run.sh
-# Live locally at http://127.0.0.1:8090
-```
+---
 
-### Run Verification Suite
+## 🚀 What Has Been Built
 
-```bash
-python3 tests/verify_exornet.py
-```
+- **Suspicious Message & Scam Analyzer**: Instant risk inspection of forwarded mobile-money and SMS alerts flagging impersonation and social-engineering patterns.
+- **Everyday Product Authenticity Checks**: Guided verification flows for common beverages, cosmetics, and pharmaceuticals using clear visual and batch cues.
+- **Clean Conversational Interface**: Zero-friction mobile-first web experience designed for low-bandwidth everyday use.
+- **Structured Trust Telemetry**: Lightweight local ledger tracking recurring scam vectors and community alert patterns.
+
+---
+
+*Exornet — Instant Consumer Trust in Your Pocket.*
